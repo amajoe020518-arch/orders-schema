@@ -27,5 +27,5 @@ jobs:
       PGPASSWORD: test
     steps:
       - uses: actions/checkout@v4
-      - run: psq1 -v ON_ERROR_STOP=1 -f schema.sql
-      - run: psq1 -v ON_ERROR_STOP=1 -f test.sql
+      - run: psql -v ON_ERROR_STOP=1 -f schema.sql
+      - run: psql -v ON_ERROR_STOP=1 -f test.sql
